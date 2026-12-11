@@ -1,7 +1,6 @@
 # Plan de estudios — Carrera de Game Design
 
 > **Departamento:** Game Design · **Responsable:** Dirección Académica
-> Institución simulada con fines educativos, inspirada en el enfoque de Image Campus. No otorga títulos oficiales.
 
 ## Perfil del estudiante
 

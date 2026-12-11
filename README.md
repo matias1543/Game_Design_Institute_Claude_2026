@@ -1,6 +1,6 @@
 # Carrera de Game Design
 
-**Departamento de Game Design** — Instituto de Artes, Tecnología y Producción de Videojuegos (academia simulada con fines educativos, inspirada en el enfoque de Image Campus; no otorga títulos oficiales).
+**Departamento de Game Design** — Instituto de Artes, Tecnología y Producción de Videojuegos.
 
 Formación integral en diseño de videojuegos: teoría del juego, psicología del jugador, mecánicas, game feel, prototipado, matemática aplicada, sistemas, balance, economías, combate, puzzles, level design, UX, playtesting, documentación y profesión, con un proyecto integrador evaluado por un comité de profesores.
 
