@@ -85,7 +85,7 @@
 * Creer que diseñar es tener una idea original
 * Enamorarse de una mecánica sin preguntarse qué experiencia produce
 * Copiar la superficie de un juego (el tema, el arte) sin entender sus sistemas
-* Pensar como programador: "si funciona, está bien". En diseño, que funcione es lo mínimo
+* Pensar que "si funciona, está bien". En diseño, que funcione es lo mínimo
 
 ## Actividades prácticas
 * [Ejercicios de GD01](../ejercicios/consignas/gd01/README.md)

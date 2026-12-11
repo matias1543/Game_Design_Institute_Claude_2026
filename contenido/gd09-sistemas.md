@@ -26,8 +26,8 @@
 ### Qué problema resuelve
 * Pensar en sistemas permite prever **cómo se comportará** el juego en situaciones que no diseñamos una por una (y encontrar problemas antes de que los encuentren los jugadores)
 
-### Advertencia para perfiles de software
-* La experiencia en arquitectura ayuda a modelar, pero **un sistema de juego no se diseña para ser correcto, sino para producir una experiencia**. Un sistema "elegante" en código puede generar dinámicas aburridas
+### Advertencia si venís de la programación
+* La experiencia en arquitectura de software ayuda a modelar, pero **un sistema de juego no se diseña para ser correcto, sino para producir una experiencia**. Un sistema "elegante" en código puede generar dinámicas aburridas
 
 ## Clase 2 — Recursos, flujos y Machinations
 

@@ -14,7 +14,7 @@
 7. Es un **síntoma**, no un diagnóstico. Observar qué hacía, cuánto tardó, dónde se aburrió; buscar la causa (repetición, falta de decisiones, objetivo poco claro, ritmo) y ver si se repite en otros participantes antes de cambiar nada.
 8. Contradicción entre lo que cuenta la historia y lo que hacen las mecánicas. Ejemplo clásico: un protagonista presentado como alguien común que mata a cientos de enemigos sin consecuencia narrativa.
 9. La razón variable es el calendario más persistente y se asocia a mecánicas de apuesta; es problemático cuando se combina con dinero real, presión o falta de transparencia. Es legítimo para dar sorpresa y variedad dentro del juego (botín en un roguelike), con transparencia y sin explotar al jugador.
-10. En una aplicación el objetivo es que la tarea sea **fácil y eficiente**; en un juego se diseñan **obstáculos voluntarios** y fricción deseada para producir una experiencia. La métrica de éxito no es "que funcione" sino "qué siente el jugador".
+10. En una herramienta el objetivo es que la tarea sea **fácil y eficiente**: los obstáculos son defectos. En un juego se diseñan **obstáculos voluntarios** (Suits) y fricción deseada para producir una experiencia. La medida del éxito no es "que funcione" sino "qué siente el jugador".
 
 ## Parte C — Criterios
 * ¿El análisis **explica** (por qué) o solo **describe** (qué hay)?

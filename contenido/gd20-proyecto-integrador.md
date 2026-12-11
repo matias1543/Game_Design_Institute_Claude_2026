@@ -35,7 +35,7 @@
 | 8 | Cierre | Build final, caso de estudio para portfolio, postmortem, defensa oral | Comité completo |
 
 ### Entregables finales
-1. **Build jugable** (Windows o WebGL en itch.io)
+1. **Build jugable** (Windows o web en itch.io), hecha con código o con una herramienta sin código
 2. **Documentación**: one-page, GDD vivo, 2 especificaciones de mecánica, planilla de balance, beat chart
 3. **Evidencia de playtesting**: planes, registros, resultados y cambios que generaron (mínimo 3 rondas)
 4. **Caso de estudio** para portfolio (ver [plantilla](../plantillas/caso-de-estudio.md))

@@ -6,8 +6,8 @@ Formación integral en diseño de videojuegos: teoría del juego, psicología de
 
 * **Duración:** 65 clases de 3 hs + 2 seminarios (≈ 8 meses, 2 clases por semana) · [Cronograma](contenido/cronograma.md)
 * **Estructura:** 4 niveles con proyecto de nivel; 21 materias con correlatividades · [Plan de estudios](contenido/plan-de-estudios.md)
-* **Perfil de ingreso:** pensado para un estudiante con formación en sistemas y experiencia como desarrollador, que se está formando como Game Developer y Game Designer. Empieza con una [evaluación diagnóstica](contenido/evaluacion-diagnostica.md)
-* **Herramientas:** papel y lápiz, planillas, Unity, Machinations, Figma, Python o C# para simulaciones
+* **Perfil de ingreso:** abierto, sin requisitos. Sirve para quien programa, dibuja, hace música o empieza de cero: la [evaluación diagnóstica](contenido/evaluacion-diagnostica.md) define la [ruta de cada estudiante](contenido/plan-de-estudios.md#rutas-según-la-experiencia-previa)
+* **Herramientas:** papel y lápiz, planillas, Machinations, Figma, y para prototipos digitales Unity (con C# o Visual Scripting) o motores sin código como GDevelop o Construct
 * **Salida laboral:** Game Designer, Systems Designer, Level Designer, Combat Designer, UX Designer, **Technical Designer**, diseñador independiente
 
 ## Cómo usar este repositorio

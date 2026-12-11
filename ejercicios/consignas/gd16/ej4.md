@@ -1,6 +1,8 @@
 # Ejercicio 4: Telemetría básica
 
-Agregá a tu prototipo un registro de eventos (muertes con posición, tiempo por sección, opciones elegidas) guardado en CSV o JSON.
+Registrá eventos de tus sesiones (muertes con posición, tiempo por sección, opciones elegidas):
+* **Con código**: el prototipo los guarda solo en CSV o JSON
+* **Sin código**: un observador los anota en una planilla mientras la persona juega (con la posición aproximada sobre una captura del nivel)
 * Generá un **mapa de calor** de muertes (puede ser con Python o una planilla)
 * Compará lo que dicen los datos con lo que observaste en las sesiones
 

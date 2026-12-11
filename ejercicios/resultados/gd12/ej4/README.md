@@ -18,3 +18,5 @@ según estado:
 ```
 4. Telegrafiado: cambio de color progresivo o una animación simple de "cargar" en primitivas
 5. Playtest: medir cuántos golpes recibe el jugador antes de aprender la ventana. Si nunca aprende, el telegrafiado no se lee o la ventana es muy corta
+
+**Ruta sin código:** en GDevelop o Construct, una variable de texto `estado` y un evento por estado con un temporizador; en Unity, **State Graph** de Visual Scripting, que ya es una máquina de estados visual.

@@ -2,22 +2,38 @@
 
 > **Departamento:** Game Design · **Responsable:** Dirección Académica
 
-## Perfil del estudiante
+## Perfil de ingreso
 
-* Formación como **Analista de Sistemas** y experiencia como **desarrollador Full Stack**
-* Cursa una licenciatura en desarrollo y diseño de videojuegos; está aprendiendo **Unity y C#**
-* Objetivo profesional: **Game Developer y Game Designer**, con interés especial en el desarrollo **independiente**
-* Su experiencia en programación es mucho mayor que en diseño, arte, sonido y narrativa
+* **No hay requisitos obligatorios.** La carrera está pensada para personas con experiencias muy distintas: quien programa, quien dibuja o diseña, quien hace música o sonido, o quien empieza de cero
+* Lo único necesario es **jugar con atención** y estar dispuesto a **probar, equivocarse y medir**
+* Al empezar se hace una [evaluación diagnóstica](evaluacion-diagnostica.md) que define la **ruta** de cada estudiante
+* Si estudian varias personas juntas, cada una lleva su propio [registro de progreso](../plantillas/registro-progreso.md) y sus entregas en su carpeta (ver [cómo entregar](../ENTREGAS.md)). Estudiar en grupo es una ventaja: las revisiones entre pares y los playtests cruzados son parte de la carrera
 
-**Cómo se adapta la carrera a este perfil:**
-* **No** se enseña a programar: los prototipos en Unity se guían paso a paso con pseudocódigo y se espera que el estudiante los implemente
-* La experiencia en software se aprovecha donde **ayuda** (sistemas, datos, simulaciones, telemetría) y se señala donde **engaña**: un juego no es una aplicación. Lo que importa es la experiencia que produce, no si "funciona"
-* Los fundamentos de diseño, psicología y análisis se trabajan **desde cero**: tener experiencia programando no significa conocerlos
-* Al empezar se hace una [evaluación diagnóstica](evaluacion-diagnostica.md) para ajustar la profundidad de cada materia
+## Rutas según la experiencia previa
+
+| Si venís de... | Qué te va a servir | Riesgo a cuidar | Qué reforzar |
+|---|---|---|---|
+| **Programación** | Prototipar solo, simular sistemas (GD08), telemetría (GD16), especificaciones (GD17) | Pensar que "si funciona, está bien"; sobrediseñar el código de un prototipo; describir en lugar de analizar | GD01–GD04 (teoría, psicología y análisis), lecturas extra |
+| **Arte o diseño visual** | Comunicación visual, legibilidad, UX (GD15), level design (GD14) | Pulir lo visual antes de validar la mecánica; evitar los números | GD08–GD11 (matemática, sistemas, balance) con apoyo de planillas |
+| **Música o sonido** | Ritmo, tensión y alivio, pacing (GD10, GD14), feedback (GD06) | Igual que arte: evitar los sistemas y los números | GD08–GD11 |
+| **Sin experiencia previa** | Mirada fresca de jugador | Querer hacer un juego enorme de entrada | Ritmo normal; proyectos chicos; prototipos sin código |
+
+### Prototipar con o sin programación
+
+Varias materias piden prototipos digitales (GD06, GD07, GD12, GD14, GD16). Cada estudiante elige su ruta:
+
+* **Con código**: Unity con C#. Las resoluciones dan guía y pseudocódigo, no sistemas completos
+* **Sin código**:
+  * **Unity Visual Scripting** (incluido en Unity)
+  * **GDevelop** o **Construct** (motores 2D con eventos visuales, muy rápidos para prototipar)
+  * **PuzzleScript** (puzzles en grilla), **Bitsy** (exploración y narrativa), **Twine** (narrativa ramificada)
+  * **Papel y planillas** para sistemas, economía y balance
+* **En dupla**: una persona con perfil de diseño y otra con perfil técnico pueden prototipar juntas, siempre que **cada una** documente sus decisiones de diseño
+* Para profundizar en programación de juegos existe la carrera de **Programación de Videojuegos** de la academia; no es requisito para esta
 
 ## Perfil del egresado y competencias profesionales
 
-Al terminar, el estudiante podrá:
+Al terminar, cada estudiante podrá:
 
 1. **Analizar** un videojuego y explicar por qué funciona (o no), usando marcos teóricos y evidencia
 2. **Definir** la experiencia buscada y los pilares de diseño de un proyecto

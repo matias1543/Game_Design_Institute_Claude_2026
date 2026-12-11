@@ -28,3 +28,7 @@ cada paso de física:
 6. **Gimnasio**: plataformas separadas 2, 3, 4 y 5 unidades; alturas de 1 a 4
 
 **Criterios:** el salto cumple la altura y el tiempo configurados (verificalo midiendo); coyote y buffer se pueden activar y desactivar para comparar.
+
+**Ruta sin código:**
+* **GDevelop / Construct**: el comportamiento de plataformas ya trae gravedad, salto y velocidad máxima como parámetros. Calculá la gravedad y la velocidad inicial con las fórmulas de la teoría y cargalas. El coyote time y el buffer se arman con eventos y temporizadores ("si dejó el piso hace menos de 0,1 s y presiona saltar → saltar")
+* **Unity Visual Scripting**: la misma lógica del pseudocódigo, con nodos (`On Update`, `Timer`, `If`, `Set Velocity`)

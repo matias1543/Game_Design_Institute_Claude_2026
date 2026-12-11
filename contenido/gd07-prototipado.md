@@ -51,10 +51,10 @@
 
 ## Clase 3 — Prototipo digital en Unity
 
-**Nota del Departamento de Programación:** en este curso no se entregan sistemas completos. El estudiante implementa cada prototipo; la guía indica **qué** construir, **por qué** y qué **decisiones** tomar.
+**Nota del Departamento de Programación:** en este curso no se entregan sistemas completos. Cada estudiante implementa su prototipo; la guía indica **qué** construir, **por qué** y qué **decisiones** tomar. Si no programás, seguí los mismos pasos con **Unity Visual Scripting**, **GDevelop** o **Construct** (ver [prototipar con o sin programación](plan-de-estudios.md#prototipar-con-o-sin-programación)).
 
 ### Principios para prototipar rápido
-* **Código descartable**: en un prototipo, la velocidad importa más que la arquitectura. No aplicar patrones "por las dudas" (para un perfil de desarrollador, este es el error más común)
+* **Código descartable**: en un prototipo, la velocidad importa más que la arquitectura. No aplicar patrones "por las dudas" (si venís de la programación, este es el error más común)
 * **Primitivas** (cubos, cápsulas) y colores planos. Sin arte
 * **Exponer los parámetros** para ajustar sin recompilar (campos serializados, un ScriptableObject de configuración)
 * **Un prototipo, una pregunta**: si aparecen otras preguntas, anotarlas para otro prototipo
@@ -83,7 +83,7 @@ al chocar un enemigo empujado contra un obstáculo:
 * Decisiones que el estudiante debe tomar y justificar: ¿cono o radio? ¿el empuje usa física (Rigidbody) o desplazamiento controlado? ¿cómo sabe el jugador que el choque hizo daño?
 
 ### Herramientas alternativas
-* **Unity** (lo que el estudiante está aprendiendo), **Godot**, **PICO-8** (prototipos muy rápidos con limitaciones fuertes), **Twine** (narrativa), **Figma** (UX), **planillas** (sistemas y economía)
+* **Unity** (con C# o Visual Scripting), **GDevelop** y **Construct** (sin código), **Godot**, **PICO-8** (prototipos muy rápidos con limitaciones fuertes), **Twine** (narrativa), **Figma** (UX), **planillas** (sistemas y economía)
 
 ### ¿Qué hacer después de un prototipo?
 * **Seguir**: la respuesta es sí y genera nuevas preguntas → siguiente prototipo

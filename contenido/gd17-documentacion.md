@@ -59,8 +59,8 @@
 * **Una fuente de verdad**: si los valores están en la planilla, el documento enlaza a la planilla
 * **Versionar** y fechar
 
-### Para perfiles de software
-* La experiencia con historias de usuario, criterios de aceptación y documentación técnica es una **ventaja**. La diferencia: la especificación de juego también tiene que transmitir la **intención de experiencia**, no solo el comportamiento
+### Según tu experiencia previa
+* Si venís de la programación, la experiencia con historias de usuario, criterios de aceptación y documentación técnica es una **ventaja**. Si venís del arte o la música, tu ventaja es **comunicar visualmente** (diagramas, mockups, referencias). En ambos casos, la diferencia es que la especificación de juego también tiene que transmitir la **intención de experiencia**, no solo el comportamiento
 
 ### Errores frecuentes
 * Documentos enormes escritos antes de prototipar
@@ -89,4 +89,4 @@
 2. ¿Qué secciones tiene una especificación de mecánica?
 3. Reescribí con precisión: "El enemigo ataca seguido y hace bastante daño".
 4. ¿Qué es un one-page y para qué sirve?
-5. ¿Qué parte de tu experiencia en software te sirve para documentar y qué parte no alcanza?
+5. ¿Qué parte de tu experiencia previa (programación, arte, música, escritura u otra) te sirve para documentar y qué parte no alcanza?

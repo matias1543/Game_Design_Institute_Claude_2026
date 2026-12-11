@@ -1,6 +1,6 @@
 # Ejercicio 2: Salto parametrizado en Unity
 
-Implementá en Unity un personaje 2D o 3D con:
+Implementá un personaje 2D o 3D con:
 * Salto definido por **altura** y **tiempo al ápice** (parámetros expuestos)
 * Gravedad de caída mayor que la de subida
 * Altura variable al soltar el botón
@@ -8,6 +8,8 @@ Implementá en Unity un personaje 2D o 3D con:
 * Un gimnasio de prueba con plataformas a distancias conocidas
 
 **Importante:** implementalo vos. La resolución tiene pasos y pseudocódigo, no el sistema completo.
+
+**Ruta según tu experiencia:** con C# en Unity, con **Unity Visual Scripting** o con un motor sin código (**GDevelop**, **Construct**). Lo que se evalúa es el diseño y el ajuste, no la herramienta.
 
 ---
 

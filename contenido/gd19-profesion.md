@@ -6,7 +6,7 @@
 > * Conocer los roles de diseño en la industria
 > * Construir un portfolio de diseñador
 > * Prepararse para entrevistas y pruebas de diseño
-> * Aprovechar el perfil técnico previo como ventaja
+> * Aprovechar la experiencia previa (técnica, artística o musical) como ventaja
 >
 > **Conocimientos previos:** GD17
 
@@ -25,10 +25,15 @@
 | **Technical Designer** | Puente entre diseño y programación: scripting, herramientas, implementación de mecánicas |
 | **Lead / Director de diseño** | Visión de diseño, coordinación del equipo |
 
-### El perfil técnico como ventaja
-* Un diseñador que programa puede **prototipar solo**, entender las restricciones técnicas y comunicarse mejor con programación
-* El rol de **Technical Designer** combina las dos cosas, y es una salida natural para este perfil
-* Riesgo a evitar: presentarse como "programador que también diseña" sin mostrar **criterio de diseño**
+### Tu experiencia previa como ventaja
+| Si venís de... | Ventaja | Roles cercanos | Riesgo |
+|---|---|---|---|
+| **Programación** | Prototipar solo, entender restricciones técnicas | **Technical Designer**, Systems Designer | Presentarse como "programador que también diseña" sin mostrar criterio de diseño |
+| **Arte o diseño visual** | Comunicar con imágenes, legibilidad | Level Designer, UX Designer | Portfolio con arte y sin diseño (mecánicas, sistemas, evidencia) |
+| **Música o sonido** | Ritmo, emoción, feedback | Diseñador en estudios chicos, juegos musicales | No mostrar el proceso de diseño |
+| **Sin experiencia previa** | Ninguna atadura | Game Designer generalista en equipos chicos | Portfolio solo con ideas, sin juegos jugables |
+
+* En todos los casos, lo que distingue a un diseñador es el **criterio**: decisiones justificadas con la experiencia buscada y con evidencia
 
 ### Portfolio de diseñador
 * El diseño **no se ve en una captura**. Un portfolio de diseño muestra **proceso y razonamiento**:
@@ -81,7 +86,7 @@
 * Charlas de GDC sobre portfolios y entrevistas de diseño (buscar "design portfolio", "design test")
 
 ## Autoevaluación
-1. ¿Qué hace un Technical Designer y por qué es una salida natural para tu perfil?
+1. Según tu experiencia previa, ¿qué rol de diseño te queda más cerca y qué te falta para llegar?
 2. ¿Qué debe mostrar un caso de estudio de diseño?
 3. ¿Qué cuidados tendrías con una prueba de diseño muy larga?
 4. Prepará una historia de proyecto con el formato situación → problema → acción → resultado.

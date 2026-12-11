@@ -1,6 +1,6 @@
 # Ejercicio 2: Gimnasio de métricas
 
-En Unity, construí un **gimnasio de métricas** para tu personaje (del ejercicio de salto de GD06 o uno nuevo):
+En Unity (u otro motor), construí un **gimnasio de métricas** para tu personaje (del ejercicio de salto de GD06, uno de los *Starter Assets* de Unity o el comportamiento de plataformas de GDevelop o Construct):
 * Saltos de distintas distancias y alturas marcadas
 * Pasillos de distintos anchos
 * Coberturas de distintas alturas

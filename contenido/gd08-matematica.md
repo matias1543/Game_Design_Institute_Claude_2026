@@ -6,7 +6,7 @@
 > * Calcular probabilidades y valores esperados para tomar decisiones de diseño
 > * Entender cómo perciben el azar los jugadores (y por qué difiere de la matemática)
 > * Usar funciones y curvas para progresión y balance
-> * Simular sistemas con código (Monte Carlo) aprovechando la experiencia en programación
+> * Simular sistemas (Monte Carlo) con una planilla o con código
 >
 > **Conocimientos previos:** GD02; matemática de secundaria. Si la evaluación diagnóstica mostró buena base, esta materia se acelera y se enfoca en simulación
 
@@ -80,7 +80,7 @@
 ## Clase 4 — Simulación (Monte Carlo)
 
 * Cuando el sistema es demasiado complejo para calcular a mano, se **simula**: correr el sistema miles de veces con números aleatorios y mirar los resultados
-* Ideal para un perfil de programador: es código simple que responde preguntas de diseño
+* Se puede hacer **sin programar** (una planilla con `ALEATORIO()` y miles de filas) o con unas pocas líneas de código si sabés programar
 * Preguntas que responde:
   * ¿Cuántos combates tarda en promedio un jugador en conseguir un objeto?
   * ¿Cuál es la probabilidad de que un mazo haga una combinación en el turno 3?

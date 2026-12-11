@@ -1,7 +1,7 @@
 # GD00 — Evaluación diagnóstica
 
 > **Departamento:** Game Design · **Responsable:** Dirección Académica · **Duración:** 1 clase (3 h) + tarea domiciliaria
-> **Objetivo:** conocer el nivel real del estudiante en cada área para ajustar la profundidad de la carrera, sin suponer que la experiencia en programación equivale a conocer diseño.
+> **Objetivo:** conocer el nivel real del estudiante en cada área para ajustar la profundidad de la carrera, sin suponer nada por la experiencia previa: saber programar, dibujar o componer no equivale a saber diseñar juegos.
 
 ## Cómo se usa
 
@@ -34,6 +34,10 @@
 | Documentación | GDD, one-page, especificación de una mecánica | |
 | Análisis | Analizar un juego con un marco teórico | |
 | Industria | Roles de diseño (systems, level, combat, UX, economy designer) | |
+| Experiencia previa | Programación (cualquier lenguaje) | |
+| Experiencia previa | Motores o herramientas sin código (GDevelop, Construct, Visual Scripting) | |
+| Experiencia previa | Dibujo, diseño gráfico o arte digital | |
+| Experiencia previa | Música, sonido o producción audiovisual | |
 
 ## Parte B — Preguntas conceptuales (45 min)
 
@@ -46,7 +50,7 @@
 7. En un playtest, un jugador dice "este nivel es aburrido". ¿Qué hacés con esa información?
 8. ¿Qué es la **disonancia ludonarrativa**? Dá un ejemplo.
 9. ¿Por qué podría ser un problema que un juego dé recompensas aleatorias a intervalos variables? ¿Cuándo es una herramienta legítima?
-10. Explicá qué diferencia hay entre desarrollar una aplicación web y desarrollar un videojuego **desde el punto de vista del diseño** (no del código).
+10. ¿Qué diferencia hay entre diseñar una herramienta útil (una aplicación, un electrodoméstico) y diseñar un juego? Pensá en el lugar que ocupan los **obstáculos**.
 
 ## Parte C — Ejercicio práctico (domiciliario, 2–3 h)
 
@@ -71,7 +75,10 @@ Escribí: objetivo, regla principal, qué hace el botón, cómo se pierde, cómo
 
 | Resultado | Qué significa | Ajuste en la carrera |
 |---|---|---|
-| Parte A ≤ 1 en la mayoría | Punto de partida típico de un programador que entra al diseño | Ritmo normal; reforzar GD01–GD03 con lecturas extra |
+| Parte A ≤ 1 en la mayoría | Punto de partida típico de quien empieza en diseño | Ritmo normal; reforzar GD01–GD03 con lecturas extra |
+| Programación ≤ 1 | No programa todavía | Ruta **sin código** para los prototipos (ver [plan de estudios](plan-de-estudios.md#prototipar-con-o-sin-programación)) |
+| Programación ≥ 3 | Programa con soltura | Ruta con código; cuidar no sobrediseñar los prototipos; aprovechar en GD08 y GD16 |
+| Dibujo o música ≥ 3 | Experiencia artística | Aprovechar en GD06, GD14 y GD15; reforzar GD08–GD11 con planillas |
 | Matemática (A, B4, B5) ≥ 3 | Base sólida para sistemas | GD08 se puede acelerar y enfocar en simulación |
 | Análisis (C) descriptivo, sin "por qué" | Tendencia a describir en lugar de analizar | Ejercicios extra de análisis desde GD02; foco en GD04 |
 | Diseño (D) sin una decisión real | Confusión entre mecánica y desafío de reflejos | Reforzar "decisiones interesantes" en GD02 y GD05 |

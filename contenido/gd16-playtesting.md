@@ -79,7 +79,9 @@
 * Ventaja: muchos jugadores, comportamiento real. Desventaja: dice **qué** pasa, no **por qué**
 * Visualizaciones: **mapas de calor** de muertes, embudos de abandono (*funnels*), tasas de uso de armas
 * **Combinar** métodos cualitativos (por qué) y cuantitativos (cuánto)
-* Para un perfil de desarrollador: la telemetría es un buen lugar donde aportar (diseñar los eventos que se registran, procesar datos, dashboards). Recordar **privacidad**: informar y pedir consentimiento según la normativa vigente
+* **Sin programar** también se puede medir: un observador anota en una planilla dónde muere el jugador, cuánto tarda en cada sección y qué elige, y después se grafica
+* Si sabés programar, la telemetría automática es un buen lugar donde aportar (diseñar los eventos, procesar datos, dashboards)
+* Recordar **privacidad**: informar y pedir consentimiento según la normativa vigente
 
 ### De la evidencia a la decisión
 1. Listar problemas observados

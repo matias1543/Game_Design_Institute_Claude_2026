@@ -1,7 +1,7 @@
 # Ejercicio 3: Blockout con kishōtenketsu
 
 Diseñá y construí en greybox un nivel de 3–5 minutos que enseñe **una mecánica** con las 4 etapas (introducción, desarrollo, giro, conclusión).
-* Mapa en papel + beat chart + blockout en Unity (ProBuilder o cubos)
+* Mapa en papel + beat chart + blockout en el motor (en Unity, ProBuilder o cubos; en GDevelop o Construct, rectángulos de colores)
 * Playtest con 3 personas sin explicar nada
 
 ---

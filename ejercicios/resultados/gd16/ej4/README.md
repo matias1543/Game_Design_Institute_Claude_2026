@@ -18,3 +18,5 @@ al salir del juego:
 **Privacidad:** informar al participante qué se registra; no guardar datos personales.
 
 **Conclusión esperada:** los datos muestran **dónde** se muere; las observaciones explican **por qué**.
+
+**Ruta sin código:** planilla con columnas `sesión, evento, tiempo, x, y, detalle` que completa un observador; el mapa de calor se arma con un gráfico de dispersión de la planilla sobre una captura del nivel.
